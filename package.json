@@ -1,0 +1,16 @@
+{
+  "name": "striveout",
+  "version": "1.1.0",
+  "private": true,
+  "description": "StriveOut - Your outdoor Edge",
+  "scripts": {
+    "build": "echo 'Web assets ready in www/'"
+  },
+  "dependencies": {
+    "@capacitor/android": "6.1.2",
+    "@capacitor/core": "6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "6.1.2"
+  }
+}
